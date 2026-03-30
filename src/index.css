@@ -6,21 +6,50 @@
 
 body {
   font-family: Arial, sans-serif;
+}
+
+.app-shell {
+  min-height: 100vh;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* THEMES */
+.theme-light {
   background: #f5f7fb;
   color: #1f2937;
 }
 
+.theme-dark {
+  background: #111827;
+  color: #f9fafb;
+}
+
+.theme-ocean {
+  background: #dff6ff;
+  color: #06283d;
+}
+
+/* NAVBAR */
 .navbar {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background: #111827;
-  color: white;
+  flex-wrap: wrap;
   padding: 16px 24px;
+  background: #0f172a;
+  color: white;
+  gap: 16px;
 }
 
 .logo {
   font-size: 1.25rem;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
 }
 
 .nav-links {
@@ -39,6 +68,25 @@ body {
   border-bottom: 2px solid #60a5fa;
 }
 
+.theme-switcher {
+  display: flex;
+  gap: 8px;
+}
+
+.theme-button {
+  border: none;
+  border-radius: 6px;
+  padding: 8px 12px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.theme-button.selected {
+  font-weight: bold;
+  outline: 2px solid white;
+}
+
+/* PAGE HEADER */
 .page-header {
   text-align: center;
   padding: 32px 20px 16px;
@@ -48,15 +96,33 @@ body {
   margin-bottom: 8px;
 }
 
+/* CARDS */
 .card {
   max-width: 800px;
   margin: 20px auto;
-  background: white;
   padding: 24px;
   border-radius: 12px;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  transition: background-color 0.3s ease, color 0.3s ease;
 }
 
+/* CARD COLORS PER THEME */
+.theme-light .card {
+  background: white;
+  color: #1f2937;
+}
+
+.theme-dark .card {
+  background: #1f2937;
+  color: #f9fafb;
+}
+
+.theme-ocean .card {
+  background: #7dd3fc;
+  color: #06283d;
+}
+
+/* FORM */
 .contact-form {
   display: flex;
   flex-direction: column;
@@ -66,7 +132,7 @@ body {
 .contact-form input,
 .contact-form textarea {
   padding: 12px;
-  border: 1px solid #d1d5db;
+  border: 1px solid #cbd5e1;
   border-radius: 8px;
   font-size: 1rem;
 }
@@ -75,7 +141,7 @@ body {
   padding: 12px;
   border: none;
   border-radius: 8px;
-  background: #111827;
+  background: #0f172a;
   color: white;
   cursor: pointer;
 }

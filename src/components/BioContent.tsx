@@ -3,12 +3,19 @@ export default function BioContent() {
     <section className="card">
       <h2>About Me</h2>
       <p>
-        I am building a structured personal website as part of a ReactJS CRUD
-        learning module.
+        I am Bianca Dollente, a BSIT 3rd year student at Lyceum of Alabang.
       </p>
       <p>
-        My focus is on reusable components, clean routing, and scalable frontend
-        architecture.
+        As an IT student, I am passionate about learning how to create modern,
+        user-friendly, and responsive web applications.
+      </p>
+      <p>
+        I enjoy building projects using React and TypeScript because they help
+        me practice creating reusable components and organized code structures.
+      </p>
+      <p>
+        My goal is to continue improving my programming skills and become a
+        successful web developer in the future.
       </p>
     </section>
   );

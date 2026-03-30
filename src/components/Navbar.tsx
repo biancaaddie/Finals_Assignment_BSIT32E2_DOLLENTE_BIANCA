@@ -31,18 +31,21 @@ export default function Navbar() {
 
         <div className="theme-switcher">
           <button
+            type="button"
             className={theme === "light" ? "theme-button selected" : "theme-button"}
             onClick={() => setTheme("light")}
           >
             Light
           </button>
           <button
+            type="button"
             className={theme === "dark" ? "theme-button selected" : "theme-button"}
             onClick={() => setTheme("dark")}
           >
             Dark
           </button>
           <button
+            type="button"
             className={theme === "ocean" ? "theme-button selected" : "theme-button"}
             onClick={() => setTheme("ocean")}
           >
